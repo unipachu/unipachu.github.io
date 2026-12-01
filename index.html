@@ -1,105 +1,324 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Niilo Sipilä | Game Developer</title>
+    <meta name="description" content="Niilo Sipilä is a game developer from Finland specializing in gameplay programming, game design, and VR development using Unity and Unreal Engine.">
 
-    <meta name="description"
-          content="Game developer specializing in gameplay programming, game design, and VR interaction systems using Unity, Unreal Engine, and Godot.">
     <meta property="og:title" content="Niilo Sipilä | Game Developer">
-    <meta property="og:description" content="Game developer specializing in gameplay programming, game design, and VR interaction systems using Unity, Unreal Engine, and Godot.">
+    <meta property="og:description" content="Game development projects focused on gameplay programming, game design, and VR.">
     <meta property="og:image" content="https://unipachu.github.io/images/og-image.png">
     <meta property="og:url" content="https://unipachu.github.io/">
     <meta property="og:type" content="website">
+
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Niilo Sipilä | Game Developer">
     <meta name="twitter:description" content="Game developer specializing in gameplay programming, game design, and VR.">
     <meta name="twitter:image" content="https://unipachu.github.io/images/og-image.png">
-    
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" type="image/png" href="images/favicon.png">
-
 </head>
-
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <header>
+    <header class="site-header">
         <div class="container">
-            <nav>
-                <div class="logo">
-                    <a href="/">Niilo Sipilä</a>
-                </div>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a class="logo" href="#home">Niilo Sipilä</a>
 
                 <div class="nav-links">
-                    <a href="/" class="active">Home</a>
-                    <a href="/portfolio/">Portfolio</a>
-                    <a href="/vr/">VR</a>
-                    <a href="/about/">About</a>
-                    <a href="/contact/">Contact</a>
+                    <a href="#about">About Me</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#vr">VR</a>
+                    <a href="#contact">Contact</a>
                 </div>
             </nav>
         </div>
     </header>
 
-    <main>
-        <div class="container">
+    <main id="main">
+        <section class="hero section" id="home" aria-labelledby="hero-title">
+            <div class="container hero-layout">
+                <div class="hero-content">
+                    <h1 id="hero-title">Hi, I'm Niilo Sipilä.</h1>
+                    <p class="eyebrow">GAME DEVELOPER &nbsp;·&nbsp; FINLAND</p>
+                    <p class="hero-description">
+                        I create games with Unity, Unreal Engine, and Godot. I'm interested in gameplay programming,
+                        game design, and building systems that make interactive experiences engaging.
+                    </p>
 
-            <section class="hero">
-                <h1>Niilo Sipilä</h1>
-
-                <h2>
-                    Game Developer
-                </h2>
-
-                <p>
-                    I create games with Unity, Unreal Engine, and Godot.
-                </p>
-
-            </section>
-            
-            <section class="featured-work">
-
-                <div class="work-cards">
-
-                    <div class="work-card">
-                        <h3>Game Development</h3>
-
-                        <p>
-                            Game programming, game design, gameplay systems, mechanics, and narrative.
-                        </p>
-
-                        <a href="/portfolio/">View Portfolio →</a>
-                    </div>
-
-
-                    <div class="work-card">
-                        <h3>VR Development</h3>
-
-                        <p>
-                            VR interaction systems, physics-based gameplay, and motion platform integration.
-                        </p>
-
-                        <a href="/vr/">View VR Portfolio →</a>
+                    <div class="hero-actions">
+                        <a class="button" href="#projects">Explore Projects</a>
+                        <a class="button button-secondary" href="#contact">Get in Touch</a>
                     </div>
 
                 </div>
 
-            </section>
+                <div class="hero-image">
+                    <img src="images/profile.png" alt="Portrait of Niilo Sipilä">
+                </div>
+            </div>
+        </section>
 
-        </div>
+        <section class="section about-section" id="about" aria-labelledby="about-title">
+            <div class="container">
+                <div class="section-heading has-accent-line">
+                    <p class="eyebrow">A LITTLE ABOUT ME</p>
+                    <h2 id="about-title">Character Sheet</h2>
+                </div>
+
+                <div class="about-layout">
+                    <article class="info-card bio-card">
+                        <h3>Bio</h3>
+                        <p>
+                            I'm <strong>Niilo Sipilä</strong> from Finland - a game developer with experience in gameplay programming,
+                            game design, and virtual reality development. I enjoy building systems that support gameplay and narrative,
+                            from physics-based VR interactions to enemy AI.
+                        </p>
+                        <p>
+                            I have worked on both solo and team projects, taking on roles ranging from
+                            <strong>lead programmer</strong> and <strong>lead designer</strong> to
+                            <strong>multidisciplinary developer</strong>.
+                        </p>
+                        <p>
+                            I'm particularly interested in virtual reality, game narratives, and systems and mechanics that
+                            turn games into immersive and memorable experiences. I enjoy a wide variety of game genres,
+                            but some of my favorite series are <strong>Soulsborne</strong>,
+                            <strong>Resident Evil</strong>, and <strong>3D Marios</strong>.
+                            Outside of game development, I'm learning Japanese and piano.
+                        </p>
+                        <p>
+                            I'm currently <strong>working daily on personal projects</strong> focused on gameplay programming,
+                            game design, and VR development to expand my portfolio.
+                        </p>
+                    </article>
+
+                    <article class="info-card skills-card">
+                        <h3>Skills</h3>
+                        <ul class="skill-grid" aria-label="Skills">
+                            <li class="skill-item">
+                                <img class="skill-icon" src="images/skills/unity.png" alt="" aria-hidden="true" loading="lazy">
+                                <span>Unity</span>
+                            </li>
+                            <li class="skill-item">
+                                <img class="skill-icon" src="images/skills/unreal-engine.png" alt="" aria-hidden="true" loading="lazy">
+                                <span>Unreal Engine</span>
+                            </li>
+                            <li class="skill-item">
+                                <img class="skill-icon" src="images/skills/godot.png" alt="" aria-hidden="true" loading="lazy">
+                                <span>Godot</span>
+                            </li>
+                            <li class="skill-item">
+                                <img class="skill-icon" src="images/skills/c-sharp.png" alt="" aria-hidden="true" loading="lazy">
+                                <span>C#</span>
+                            </li>
+                            <li class="skill-item">
+                                <img class="skill-icon" src="images/skills/cpp.png" alt="" aria-hidden="true" loading="lazy">
+                                <span>C++</span>
+                            </li>
+                            <li class="skill-item">
+                                <img class="skill-icon" src="images/skills/gdscript.png" alt="" aria-hidden="true" loading="lazy">
+                                <span>GDScript</span>
+                            </li>
+                            <li class="skill-item">
+                                <img class="skill-icon" src="images/skills/vr.png" alt="" aria-hidden="true" loading="lazy">
+                                <span>VR</span>
+                            </li>
+                            <li class="skill-item">
+                                <img class="skill-icon" src="images/skills/git.png" alt="" aria-hidden="true" loading="lazy">
+                                <span>Git</span>
+                            </li>
+                            <li class="skill-item">
+                                <img class="skill-icon" src="images/skills/claude-code.png" alt="" aria-hidden="true" loading="lazy">
+                                <span>Claude Code</span>
+                            </li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+            <div class="container">
+                <div class="section-heading has-accent-line">
+                    <h2 id="projects-title">Projects</h2>
+                    <p class="section-description">
+                        A selection of game development and VR projects I've worked on, both independently and as part of a team.
+                    </p>
+                </div>
+
+                <div class="project-category">
+                    <div class="category-heading">
+                        <h3>Game Development</h3>
+                    </div>
+
+                    <div class="project-grid">
+                        <article class="project-card">
+                            <div class="project-media">
+                                <img src="images/project-1.png" alt="Seals and Their Behaviour gameplay" loading="lazy">
+                            </div>
+                            <div class="project-details">
+                                <h4>Seals and Their Behaviour</h4>
+                                <p class="project-role">Role: Lead Programmer</p>
+                                <p class="project-meta">Team of 8 &nbsp;·&nbsp; Early 2025</p>
+                                <p>
+                                    Programmed the game's core gameplay systems and collaborated on the design of physics-based mechanics.
+                                    Developed an AI-controlled active ragdoll seal with procedural animation, and implemented
+                                    Super Monkey Ball-inspired level tilting mechanics.
+                                </p>
+                                <p class="technologies"><strong>Technologies:</strong> Unity, C#, Unity Physics.</p>
+                                <div class="project-links">
+                                    <a class="text-link" href="https://youtu.be/0vrjIPC-EOo" target="_blank" rel="noopener noreferrer">Feature Demonstration Video <span aria-hidden="true">↗</span></a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <div class="project-media">
+                                <img src="images/project-2.png" alt="Delta Sleep project" loading="lazy">
+                            </div>
+                            <div class="project-details">
+                                <h4>Delta Sleep</h4>
+                                <p class="project-role">Role: Lead Designer</p>
+                                <p class="project-meta">Team of 8 &nbsp;·&nbsp; Summer 2023</p>
+                                <p>
+                                    Managed the team's HacknPlan workflow, translating evolving game design documentation into development tasks.
+                                    Created the opening and ending cutscene artwork, and programmed the battle transition system.
+                                </p>
+                                <p class="technologies"><strong>Technologies:</strong> Unity, C#, Photoshop.</p>
+                                <div class="project-links">
+                                    <a class="text-link" href="https://juhot.itch.io/delta-sleep" target="_blank" rel="noopener noreferrer">itch.io <span aria-hidden="true">↗</span></a>
+                                    <a class="text-link" href="https://docs.google.com/document/d/14jaehppmYz1_OCU7PIqD-QTRzvCe_S6zNV5k58xtxjE/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Game Design Document <span aria-hidden="true">↗</span></a>
+                                    <a class="text-link" href="https://youtu.be/coJVv1Uxltc?si=VSbaWco8qGAVmTA6" target="_blank" rel="noopener noreferrer">Trailer <span aria-hidden="true">↗</span></a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <div class="project-media">
+                                <img src="images/project-3.png" alt="Peli-poika project" loading="lazy">
+                            </div>
+                            <div class="project-details">
+                                <h4>Peli-poika</h4>
+                                <p class="project-role">Role: Programmer, Designer, Artist, Composer, Sound Designer, Writer</p>
+                                <p class="project-meta">Team of 3 &nbsp;·&nbsp; Early 2023</p>
+                                <p>
+                                    Designed and implemented numerous gameplay features. Programmed the core mechanics, cutscenes,
+                                    and a JSON-based save system. Created character and environment art, composed the music,
+                                    recorded the sound effects, and wrote the narrative.
+                                </p>
+                                <p class="technologies"><strong>Technologies:</strong> Unity, C#, Photoshop, Procreate, Audacity, GarageBand.</p>
+                                <div class="project-links">
+                                    <a class="text-link" href="https://youtu.be/4_27EGxk6K4" target="_blank" rel="noopener noreferrer">Walkthrough Video <span aria-hidden="true">↗</span></a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="project-card project-card-video">
+                            <div class="project-details">
+                                <h4>Other Works</h4>
+                                <p>A compilation showcasing several additional game projects and prototypes.</p>
+                            </div>
+                            <div class="project-media video-container">
+                                <iframe
+                                    src="https://www.youtube.com/embed/3hi4GK6VfjI"
+                                    title="Other Works - game projects and prototypes"
+                                    loading="lazy"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    referrerpolicy="strict-origin-when-cross-origin"
+                                    allowfullscreen>
+                                </iframe>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="project-category vr-category" id="vr">
+                    <div class="category-heading">
+                        <h3>VR Development</h3>
+                    </div>
+
+                    <div class="project-grid">
+                        <article class="project-card">
+                            <div class="project-media">
+                                <img src="images/unity-vr-prototype.gif" alt="Unity VR Prototype demonstration" loading="lazy">
+                            </div>
+                            <div class="project-details">
+                                <h4>Unity VR Prototype</h4>
+                                <p class="project-role">Role: Solo developer</p>
+                                <p class="project-meta">Summer 2026</p>
+                                <p>
+                                    Developed a VR research prototype comparing physics-based grabbing systems implemented with both
+                                    Unity GameObjects (PhysX) and DOTS ECS (Unity Physics), enabling direct comparison of architecture,
+                                    performance, and interaction behavior.
+                                </p>
+                                <p class="technologies"><strong>Technologies:</strong> Unity 6.3, C#, XR Interaction Toolkit, PhysX (GameObjects), DOTS ECS with Unity Physics.</p>
+                                <div class="project-links">
+                                    <a class="text-link" href="https://github.com/unipachu/UnityVRPrototype" target="_blank" rel="noopener noreferrer">GitHub Repository <span aria-hidden="true">↗</span></a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="project-card">
+                            <div class="project-media">
+                                <img src="images/chaos-vehicle-vr-template.gif" alt="Chaos Vehicle VR Template demonstration" loading="lazy">
+                            </div>
+                            <div class="project-details">
+                                <h4>Chaos Vehicle VR Template</h4>
+                                <p class="project-role">Role: Solo developer</p>
+                                <p class="project-meta">Summer 2026</p>
+                                <p>
+                                    Developed a VR-enabled vehicle prototype using Unreal Engine's Chaos Vehicles system, featuring
+                                    multiple input methods, 6DOF motion platform integration, and an in-game miniature (shown in the GIF)
+                                    that visualizes real-world motion platform movement for testing and debugging.
+                                </p>
+                                <p class="technologies"><strong>Technologies:</strong> Unreal Engine 5.7, C++, Blueprints, Chaos Vehicles, VR.</p>
+                                <div class="project-links">
+                                    <a class="text-link" href="https://github.com/unipachu/ChaosVehicleVRTemplate" target="_blank" rel="noopener noreferrer">GitHub Repository <span aria-hidden="true">↗</span></a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+            <div class="container">
+                <div class="section-heading has-accent-line">
+                    <h2 id="contact-title">Contact</h2>
+                    <p class="section-description">
+                        Feel free to get in touch regarding game development, programming, VR, or collaboration opportunities.
+                    </p>
+                </div>
+
+                <div class="contact-grid">
+                    <article class="contact-card">
+                        <h3>Email</h3>
+                        <a href="mailto:sipinii@hotmail.com">sipinii@hotmail.com</a>
+                    </article>
+                    <article class="contact-card">
+                        <h3>GitHub</h3>
+                        <a href="https://github.com/unipachu" target="_blank" rel="noopener noreferrer">github.com/unipachu <span aria-hidden="true">↗</span></a>
+                    </article>
+                    <article class="contact-card">
+                        <h3>LinkedIn</h3>
+                        <a href="https://www.linkedin.com/in/niilo-s-b567a1142" target="_blank" rel="noopener noreferrer">linkedin.com/in/niilo-s-b567a1142 <span aria-hidden="true">↗</span></a>
+                    </article>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <footer>
-        <div class="container">
+    <footer class="site-footer">
+        <div class="container footer-content">
             <p>© 2026 Niilo Sipilä</p>
-
             <div class="footer-links">
                 <a href="https://github.com/unipachu" target="_blank" rel="noopener noreferrer">GitHub</a>
                 <a href="https://www.linkedin.com/in/niilo-s-b567a1142" target="_blank" rel="noopener noreferrer">LinkedIn</a>
@@ -108,7 +327,103 @@
             </div>
         </div>
     </footer>
+    <script>
+        (() => {
+            const title = document.querySelector("#hero-title");
+            const supportsHover = window.matchMedia("(hover: hover) and (pointer: fine)");
+            const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
+            if (!title || !supportsHover.matches || prefersReducedMotion.matches) {
+                return;
+            }
+
+            const titleText = title.textContent;
+            const characters = [];
+
+            title.setAttribute("aria-label", titleText);
+            title.textContent = "";
+
+            titleText.split(/(\s+)/).forEach((part) => {
+                if (/^\s+$/.test(part)) {
+                    title.appendChild(document.createTextNode(part));
+                    return;
+                }
+
+                const word = document.createElement("span");
+                word.className = "title-word";
+                word.setAttribute("aria-hidden", "true");
+
+                Array.from(part).forEach((character) => {
+                    const characterElement = document.createElement("span");
+                    characterElement.className = "title-char";
+                    characterElement.textContent = character;
+                    word.appendChild(characterElement);
+                    characters.push(characterElement);
+                });
+
+                title.appendChild(word);
+            });
+
+            let pointerX = 0;
+            let pointerY = 0;
+            let animationFrame = 0;
+            let isPointerInside = false;
+
+            const updateCharacterPositions = () => {
+                animationFrame = 0;
+
+                if (!isPointerInside) {
+                    return;
+                }
+
+                const influenceRadius = 52;
+                const maximumLift = 10;
+
+                characters.forEach((character) => {
+                    const bounds = character.getBoundingClientRect();
+                    const centerX = bounds.left + bounds.width / 2;
+                    const centerY = bounds.top + bounds.height / 2;
+                    const distanceX = centerX - pointerX;
+                    const distanceY = centerY - pointerY;
+                    const distanceSquared = distanceX * distanceX + distanceY * distanceY;
+                    const lift = maximumLift * Math.exp(
+                        -distanceSquared / (2 * influenceRadius * influenceRadius)
+                    );
+
+                    character.style.setProperty("--lift", `${-lift.toFixed(2)}px`);
+                });
+            };
+
+            const resetCharacterPositions = () => {
+                isPointerInside = false;
+
+                if (animationFrame) {
+                    cancelAnimationFrame(animationFrame);
+                    animationFrame = 0;
+                }
+
+                characters.forEach((character) => {
+                    character.style.setProperty("--lift", "0px");
+                });
+            };
+
+            title.addEventListener("pointermove", (event) => {
+                if (event.pointerType === "touch") {
+                    return;
+                }
+
+                pointerX = event.clientX;
+                pointerY = event.clientY;
+                isPointerInside = true;
+
+                if (!animationFrame) {
+                    animationFrame = requestAnimationFrame(updateCharacterPositions);
+                }
+            });
+
+            title.addEventListener("pointerleave", resetCharacterPositions);
+            window.addEventListener("blur", resetCharacterPositions);
+        })();
+    </script>
 </body>
-
 </html>
