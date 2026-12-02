@@ -141,6 +141,35 @@ a:hover {
     color: var(--accent-color);
 }
 
+.nav-links .nav-download {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 8px 13px;
+    border: 1px solid var(--accent-color);
+    border-radius: 7px;
+    background: var(--accent-color);
+    color: #202225;
+    font-size: 0.88rem;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: background-color 160ms ease, border-color 160ms ease, transform 160ms ease;
+}
+
+.nav-links .nav-download:hover,
+.nav-links .nav-download:focus-visible {
+    border-color: var(--accent-hover-color);
+    background: var(--accent-hover-color);
+    color: #202225;
+    transform: translateY(-2px);
+}
+
+.download-icon {
+    font-size: 1rem;
+    line-height: 1;
+}
+
 /* Introduction */
 
 .hero {
@@ -650,12 +679,19 @@ a:hover {
 
     .nav-links {
         width: 100%;
-        justify-content: space-between;
-        gap: 12px;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        gap: 12px 18px;
     }
 
     .nav-links a {
         font-size: 0.86rem;
+    }
+
+    .nav-links .nav-download {
+        margin-left: auto;
+        padding: 7px 10px;
+        font-size: 0.82rem;
     }
 
     .hero-layout {
