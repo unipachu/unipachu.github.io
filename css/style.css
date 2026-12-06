@@ -716,6 +716,14 @@ a:hover {
         white-space: nowrap;
     }
 
+    /* Prevent touch browsers from leaving tapped navigation links highlighted. */
+    @media (hover: none) and (pointer: coarse) {
+        .nav-links a:hover,
+        .nav-links a:focus-visible {
+            color: var(--muted-text-color);
+        }
+    }
+
     .nav-download {
         grid-column: 2;
         grid-row: 1;
