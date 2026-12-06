@@ -149,6 +149,18 @@ a:hover {
     color: var(--accent-color);
 }
 
+/* Touch navigation highlights the section currently in view. */
+@media (hover: none) and (pointer: coarse) {
+    .nav-links a:hover:not([aria-current="location"]),
+    .nav-links a:focus-visible:not([aria-current="location"]) {
+        color: var(--muted-text-color);
+    }
+
+    .nav-links a[aria-current="location"] {
+        color: var(--accent-color);
+    }
+}
+
 .nav-download {
     display: inline-flex;
     flex: 0 0 auto;
@@ -714,14 +726,6 @@ a:hover {
         font-size: 0.8rem;
         text-align: right;
         white-space: nowrap;
-    }
-
-    /* Prevent touch browsers from leaving tapped navigation links highlighted. */
-    @media (hover: none) and (pointer: coarse) {
-        .nav-links a:hover,
-        .nav-links a:focus-visible {
-            color: var(--muted-text-color);
-        }
     }
 
     .nav-download {
