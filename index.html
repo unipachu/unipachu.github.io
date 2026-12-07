@@ -249,7 +249,17 @@
                     <div class="project-grid">
                         <article class="project-card">
                             <div class="project-media">
-                                <img src="images/unity-vr-prototype.gif" alt="Unity VR Prototype demonstration" loading="lazy">
+                                <video
+                                    class="project-video"
+                                    muted
+                                    playsinline
+                                    loop
+                                    preload="none"
+                                    poster="images/unity-vr-prototype-poster.jpg"
+                                    aria-label="Unity VR Prototype demonstration">
+                                    <source data-src="images/unity-vr-prototype-480p.mp4" type="video/mp4">
+                                    Your browser does not support HTML video.
+                                </video>
                             </div>
                             <div class="project-details">
                                 <h4>Unity VR Prototype</h4>
@@ -269,7 +279,17 @@
 
                         <article class="project-card">
                             <div class="project-media">
-                                <img src="images/chaos-vehicle-vr-template.gif" alt="Chaos Vehicle VR Template demonstration" loading="lazy">
+                                <video
+                                    class="project-video"
+                                    muted
+                                    playsinline
+                                    loop
+                                    preload="none"
+                                    poster="images/chaos-vehicle-vr-template-poster.jpg"
+                                    aria-label="Chaos Vehicle VR Template demonstration">
+                                    <source data-src="images/chaos-vehicle-vr-template-480p.mp4" type="video/mp4">
+                                    Your browser does not support HTML video.
+                                </video>
                             </div>
                             <div class="project-details">
                                 <h4>Chaos Vehicle VR Template</h4>
@@ -338,6 +358,55 @@
             </div>
         </div>
     </footer>
+    <script>
+        (() => {
+            const videos = Array.from(document.querySelectorAll(".project-video"));
+            const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+            if (videos.length === 0 || prefersReducedMotion.matches) {
+                return;
+            }
+
+            const preloadVideo = (video) => {
+                const source = video.querySelector("source[data-src]");
+
+                if (!source || video.dataset.loading === "true") {
+                    return;
+                }
+
+                video.dataset.loading = "true";
+                video.preload = "auto";
+
+                video.addEventListener("canplaythrough", () => {
+                    video.dataset.ready = "true";
+                    const playRequest = video.play();
+
+                    if (playRequest && typeof playRequest.catch === "function") {
+                        playRequest.catch(() => {
+                            // Keep the poster visible if the browser blocks autoplay.
+                        });
+                    }
+                }, { once: true });
+
+                source.src = source.dataset.src;
+                video.load();
+            };
+
+            const startPreloading = () => {
+                videos.forEach((video, index) => {
+                    window.setTimeout(() => preloadVideo(video), index * 500);
+                });
+            };
+
+            window.addEventListener("load", () => {
+                if (typeof window.requestIdleCallback === "function") {
+                    window.requestIdleCallback(startPreloading, { timeout: 1500 });
+                } else {
+                    window.setTimeout(startPreloading, 500);
+                }
+            }, { once: true });
+        })();
+    </script>
     <script>
         (() => {
             const touchNavigation = window.matchMedia("(hover: none) and (pointer: coarse)");

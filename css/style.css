@@ -494,10 +494,16 @@ a:hover {
     background: #17191c;
 }
 
-.project-media img {
+.project-media img,
+.project-media video {
+    display: block;
     width: 100%;
     aspect-ratio: 16 / 9;
     object-fit: cover;
+}
+
+.project-video {
+    background: #17191c;
 }
 
 .project-details {
