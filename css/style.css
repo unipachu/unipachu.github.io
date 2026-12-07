@@ -239,6 +239,25 @@ a:hover {
     font-size: clamp(1.3rem, 2.4vw, 1.7rem);
 }
 
+.eyebrow-controller {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.6em;
+    height: 1.6em;
+    border-radius: 50%;
+    background-color: var(--accent-color);
+    font-size: 0.62em;
+    letter-spacing: 0;
+    line-height: 1;
+    vertical-align: 0.24em;
+}
+
+.eyebrow-controller-emoji {
+    display: block;
+    transform: translateY(-0.12em);
+}
+
 .hero-description {
     max-width: 650px;
     margin-bottom: 30px;
