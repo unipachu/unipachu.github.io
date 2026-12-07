@@ -9,16 +9,16 @@
 
     <meta property="og:title" content="Niilo Sipilä | Game Developer">
     <meta property="og:description" content="Game development projects focused on gameplay programming, game design, and VR.">
-    <meta property="og:image" content="https://unipachu.github.io/images/og-image.png">
+    <meta property="og:image" content="https://unipachu.github.io/images/og-image.jpg">
     <meta property="og:url" content="https://unipachu.github.io/">
     <meta property="og:type" content="website">
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Niilo Sipilä | Game Developer">
     <meta name="twitter:description" content="Game developer specializing in gameplay programming, game design, and VR.">
-    <meta name="twitter:image" content="https://unipachu.github.io/images/og-image.png">
+    <meta name="twitter:image" content="https://unipachu.github.io/images/og-image.jpg">
 
-    <link rel="preload" as="image" href="images/profile.png" fetchpriority="high">
+    <link rel="preload" as="image" href="images/profile.jpg" fetchpriority="high">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -68,7 +68,7 @@
                 </div>
 
                 <div class="hero-image">
-                    <img src="images/profile.png" alt="Portrait of Niilo Sipilä" loading="eager" fetchpriority="high" decoding="async">
+                    <img src="images/profile.jpg" alt="Portrait of Niilo Sipilä" loading="eager" fetchpriority="high" decoding="async">
                 </div>
             </div>
         </section>
@@ -165,7 +165,17 @@
                     <div class="project-grid">
                         <article class="project-card">
                             <div class="project-media">
-                                <img data-src="images/project-1.png" alt="Seals and Their Behaviour gameplay" fetchpriority="low" decoding="async">
+                                <video
+                                    class="project-video"
+                                    muted
+                                    playsinline
+                                    loop
+                                    preload="none"
+                                    data-poster="images/project-1.jpg"
+                                    aria-label="Seals and Their Behaviour gameplay demonstration">
+                                    <source data-src="images/project-1-480p.mp4" type="video/mp4">
+                                    Your browser does not support HTML video.
+                                </video>
                             </div>
                             <div class="project-details">
                                 <h4>Seals and Their Behaviour</h4>
@@ -185,7 +195,17 @@
 
                         <article class="project-card">
                             <div class="project-media">
-                                <img data-src="images/project-2.png" alt="Delta Sleep project" fetchpriority="low" decoding="async">
+                                <video
+                                    class="project-video"
+                                    muted
+                                    playsinline
+                                    loop
+                                    preload="none"
+                                    data-poster="images/project-2.jpg"
+                                    aria-label="Delta Sleep gameplay demonstration">
+                                    <source data-src="images/project-2-480p.mp4" type="video/mp4">
+                                    Your browser does not support HTML video.
+                                </video>
                             </div>
                             <div class="project-details">
                                 <h4>Delta Sleep</h4>
@@ -206,7 +226,17 @@
 
                         <article class="project-card">
                             <div class="project-media">
-                                <img data-src="images/project-3.png" alt="Peli-poika project" fetchpriority="low" decoding="async">
+                                <video
+                                    class="project-video"
+                                    muted
+                                    playsinline
+                                    loop
+                                    preload="none"
+                                    data-poster="images/project-3.jpg"
+                                    aria-label="Peli-poika gameplay demonstration">
+                                    <source data-src="images/project-3-480p.mp4" type="video/mp4">
+                                    Your browser does not support HTML video.
+                                </video>
                             </div>
                             <div class="project-details">
                                 <h4>Peli-poika</h4>
@@ -361,7 +391,7 @@
     </footer>
     <script>
         (() => {
-            const profileImage = document.querySelector('.hero-image img[src="images/profile.png"]');
+            const profileImage = document.querySelector('.hero-image img[src="images/profile.jpg"]');
             const pageImages = Array.from(document.querySelectorAll('img[data-src]'));
             const videos = Array.from(document.querySelectorAll(".project-video"));
             const videoFrame = document.querySelector('iframe[data-src]');
