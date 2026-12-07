@@ -18,6 +18,7 @@
     <meta name="twitter:description" content="Game developer specializing in gameplay programming, game design, and VR.">
     <meta name="twitter:image" content="https://unipachu.github.io/images/og-image.png">
 
+    <link rel="preload" as="image" href="images/profile.png" fetchpriority="high">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -67,7 +68,7 @@
                 </div>
 
                 <div class="hero-image">
-                    <img src="images/profile.png" alt="Portrait of Niilo Sipilä">
+                    <img src="images/profile.png" alt="Portrait of Niilo Sipilä" loading="eager" fetchpriority="high" decoding="async">
                 </div>
             </div>
         </section>
@@ -106,39 +107,39 @@
                         <h3>Skills</h3>
                         <ul class="skill-grid" aria-label="Skills">
                             <li class="skill-item">
-                                <img class="skill-icon" src="images/skills/unity.png" alt="" aria-hidden="true" loading="lazy">
+                                <img class="skill-icon" data-src="images/skills/unity.png" alt="" aria-hidden="true" fetchpriority="low" decoding="async">
                                 <span>Unity</span>
                             </li>
                             <li class="skill-item">
-                                <img class="skill-icon" src="images/skills/unreal-engine.png" alt="" aria-hidden="true" loading="lazy">
+                                <img class="skill-icon" data-src="images/skills/unreal-engine.png" alt="" aria-hidden="true" fetchpriority="low" decoding="async">
                                 <span>Unreal Engine</span>
                             </li>
                             <li class="skill-item">
-                                <img class="skill-icon" src="images/skills/godot.png" alt="" aria-hidden="true" loading="lazy">
+                                <img class="skill-icon" data-src="images/skills/godot.png" alt="" aria-hidden="true" fetchpriority="low" decoding="async">
                                 <span>Godot</span>
                             </li>
                             <li class="skill-item">
-                                <img class="skill-icon" src="images/skills/c-sharp.png" alt="" aria-hidden="true" loading="lazy">
+                                <img class="skill-icon" data-src="images/skills/c-sharp.png" alt="" aria-hidden="true" fetchpriority="low" decoding="async">
                                 <span>C#</span>
                             </li>
                             <li class="skill-item">
-                                <img class="skill-icon" src="images/skills/c-plus-plus.png" alt="" aria-hidden="true" loading="lazy">
+                                <img class="skill-icon" data-src="images/skills/c-plus-plus.png" alt="" aria-hidden="true" fetchpriority="low" decoding="async">
                                 <span>C++</span>
                             </li>
                             <li class="skill-item">
-                                <img class="skill-icon" src="images/skills/visual-studio.png" alt="" aria-hidden="true" loading="lazy">
+                                <img class="skill-icon" data-src="images/skills/visual-studio.png" alt="" aria-hidden="true" fetchpriority="low" decoding="async">
                                 <span>Visual Studio</span>
                             </li>
                             <li class="skill-item">
-                                <img class="skill-icon" src="images/skills/vr.png" alt="" aria-hidden="true" loading="lazy">
+                                <img class="skill-icon" data-src="images/skills/vr.png" alt="" aria-hidden="true" fetchpriority="low" decoding="async">
                                 <span>VR</span>
                             </li>
                             <li class="skill-item">
-                                <img class="skill-icon" src="images/skills/git.png" alt="" aria-hidden="true" loading="lazy">
+                                <img class="skill-icon" data-src="images/skills/git.png" alt="" aria-hidden="true" fetchpriority="low" decoding="async">
                                 <span>Git</span>
                             </li>
                             <li class="skill-item">
-                                <img class="skill-icon" src="images/skills/claude-code.png" alt="" aria-hidden="true" loading="lazy">
+                                <img class="skill-icon" data-src="images/skills/claude-code.png" alt="" aria-hidden="true" fetchpriority="low" decoding="async">
                                 <span>Claude Code</span>
                             </li>
                         </ul>
@@ -164,7 +165,7 @@
                     <div class="project-grid">
                         <article class="project-card">
                             <div class="project-media">
-                                <img src="images/project-1.png" alt="Seals and Their Behaviour gameplay" loading="lazy">
+                                <img data-src="images/project-1.png" alt="Seals and Their Behaviour gameplay" fetchpriority="low" decoding="async">
                             </div>
                             <div class="project-details">
                                 <h4>Seals and Their Behaviour</h4>
@@ -184,7 +185,7 @@
 
                         <article class="project-card">
                             <div class="project-media">
-                                <img src="images/project-2.png" alt="Delta Sleep project" loading="lazy">
+                                <img data-src="images/project-2.png" alt="Delta Sleep project" fetchpriority="low" decoding="async">
                             </div>
                             <div class="project-details">
                                 <h4>Delta Sleep</h4>
@@ -205,7 +206,7 @@
 
                         <article class="project-card">
                             <div class="project-media">
-                                <img src="images/project-3.png" alt="Peli-poika project" loading="lazy">
+                                <img data-src="images/project-3.png" alt="Peli-poika project" fetchpriority="low" decoding="async">
                             </div>
                             <div class="project-details">
                                 <h4>Peli-poika</h4>
@@ -225,7 +226,7 @@
                         <article class="project-card project-card-video">
                             <div class="project-media video-container">
                                 <iframe
-                                    src="https://www.youtube.com/embed/3hi4GK6VfjI"
+                                    data-src="https://www.youtube.com/embed/3hi4GK6VfjI"
                                     title="Other Works - game projects and prototypes"
                                     loading="lazy"
                                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -255,7 +256,7 @@
                                     playsinline
                                     loop
                                     preload="none"
-                                    poster="images/unity-vr-prototype-poster.jpg"
+                                    data-poster="images/unity-vr-prototype-poster.jpg"
                                     aria-label="Unity VR Prototype demonstration">
                                     <source data-src="images/unity-vr-prototype-480p.mp4" type="video/mp4">
                                     Your browser does not support HTML video.
@@ -285,7 +286,7 @@
                                     playsinline
                                     loop
                                     preload="none"
-                                    poster="images/chaos-vehicle-vr-template-poster.jpg"
+                                    data-poster="images/chaos-vehicle-vr-template-poster.jpg"
                                     aria-label="Chaos Vehicle VR Template demonstration">
                                     <source data-src="images/chaos-vehicle-vr-template-480p.mp4" type="video/mp4">
                                     Your browser does not support HTML video.
@@ -322,21 +323,21 @@
 
                 <div class="contact-grid">
                     <article class="contact-card">
-                        <img class="contact-icon" src="images/contact/email.png" alt="" aria-hidden="true" loading="lazy">
+                        <img class="contact-icon" data-src="images/contact/email.png" alt="" aria-hidden="true" fetchpriority="low" decoding="async">
                         <div class="contact-details">
                             <h3>Email</h3>
                             <a href="mailto:sipinii@hotmail.com">sipinii@hotmail.com</a>
                         </div>
                     </article>
                     <article class="contact-card">
-                        <img class="contact-icon" src="images/contact/github.png" alt="" aria-hidden="true" loading="lazy">
+                        <img class="contact-icon" data-src="images/contact/github.png" alt="" aria-hidden="true" fetchpriority="low" decoding="async">
                         <div class="contact-details">
                             <h3>GitHub</h3>
                             <a href="https://github.com/unipachu" target="_blank" rel="noopener noreferrer">github.com/unipachu <span aria-hidden="true">↗</span></a>
                         </div>
                     </article>
                     <article class="contact-card">
-                        <img class="contact-icon" src="images/contact/linkedin.png" alt="" aria-hidden="true" loading="lazy">
+                        <img class="contact-icon" data-src="images/contact/linkedin.png" alt="" aria-hidden="true" fetchpriority="low" decoding="async">
                         <div class="contact-details">
                             <h3>LinkedIn</h3>
                             <a href="https://www.linkedin.com/in/niilo-s-b567a1142" target="_blank" rel="noopener noreferrer">linkedin.com/in/niilo-s-b567a1142 <span aria-hidden="true">↗</span></a>
@@ -360,16 +361,64 @@
     </footer>
     <script>
         (() => {
+            const profileImage = document.querySelector('.hero-image img[src="images/profile.png"]');
+            const pageImages = Array.from(document.querySelectorAll('img[data-src]'));
             const videos = Array.from(document.querySelectorAll(".project-video"));
+            const videoFrame = document.querySelector('iframe[data-src]');
             const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
-            if (videos.length === 0 || prefersReducedMotion.matches) {
-                return;
-            }
+            const waitForImage = async (image) => {
+                if (!image.complete) {
+                    await new Promise((resolve) => {
+                        image.addEventListener("load", resolve, { once: true });
+                        image.addEventListener("error", resolve, { once: true });
+                    });
+                }
+
+                if (image.naturalWidth > 0 && typeof image.decode === "function") {
+                    try {
+                        await image.decode();
+                    } catch {
+                        // A failed decode should not prevent the remaining assets from loading.
+                    }
+                }
+            };
+
+            const loadPageImagesAndPosters = async () => {
+                // The profile is preloaded with high priority in <head>. Do not request
+                // other page images or video posters until it has loaded and decoded.
+                if (profileImage) {
+                    await waitForImage(profileImage);
+                }
+
+                const imageTasks = pageImages.map(async (image) => {
+                    image.loading = "eager";
+                    image.fetchPriority = "low";
+                    image.src = image.dataset.src;
+                    image.removeAttribute("data-src");
+                    await waitForImage(image);
+                });
+
+                const posterTasks = videos.map(async (video) => {
+                    const posterUrl = video.dataset.poster;
+                    if (!posterUrl) {
+                        return;
+                    }
+
+                    const posterImage = new Image();
+                    posterImage.decoding = "async";
+                    posterImage.fetchPriority = "low";
+                    posterImage.src = posterUrl;
+                    await waitForImage(posterImage);
+                    video.poster = posterUrl;
+                    video.removeAttribute("data-poster");
+                });
+
+                await Promise.all([...imageTasks, ...posterTasks]);
+            };
 
             const preloadVideo = (video) => {
                 const source = video.querySelector("source[data-src]");
-
                 if (!source || video.dataset.loading === "true") {
                     return;
                 }
@@ -389,22 +438,35 @@
                 }, { once: true });
 
                 source.src = source.dataset.src;
+                source.removeAttribute("data-src");
                 video.load();
             };
 
-            const startPreloading = () => {
+            const startVideoLoading = () => {
+                // Defer the embedded YouTube player until all local images and posters
+                // have loaded, just like the MP4 videos.
+                if (videoFrame) {
+                    videoFrame.src = videoFrame.dataset.src;
+                    videoFrame.removeAttribute("data-src");
+                }
+
+                // Respect reduced-motion preferences: keep the posters visible without
+                // downloading or automatically playing the looping MP4 demonstrations.
+                if (prefersReducedMotion.matches) {
+                    return;
+                }
+
+                // Stagger the MP4 downloads so they do not compete as aggressively.
                 videos.forEach((video, index) => {
                     window.setTimeout(() => preloadVideo(video), index * 500);
                 });
             };
 
-            window.addEventListener("load", () => {
-                if (typeof window.requestIdleCallback === "function") {
-                    window.requestIdleCallback(startPreloading, { timeout: 1500 });
-                } else {
-                    window.setTimeout(startPreloading, 500);
-                }
-            }, { once: true });
+            loadPageImagesAndPosters().then(startVideoLoading).catch((error) => {
+                console.error("Portfolio media loading encountered an error:", error);
+                // Continue to video loading if an image request fails unexpectedly.
+                startVideoLoading();
+            });
         })();
     </script>
     <script>
